@@ -1,0 +1,102 @@
+/* Main container */
+.lp-container {
+  padding: 18px;
+  background: #103977;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  border-radius: 10px;
+}
+
+/* Page heading with gradient */
+.lp-heading {
+  width: 95%;
+  text-align: center;
+  padding: 14px;
+  border-radius: 14px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(90deg, #ff6ec4, #7873f5); /* pink → purple */
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
+
+/* Card container */
+.lp-card {
+  width: 95%;
+  background: #E05F86;
+  padding: 16px 18px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 14px rgba(0,0,0,0.15);
+  border-left: 5px solid #000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 22px rgba(0,0,0,0.25);
+}
+
+/* Titles */
+.lp-title {
+  background: #000;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Text */
+.lp-text {
+  color: #222;
+  font-size: 15px;
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+/* Code box */
+.lp-code {
+  background: #1a1a1a;
+  color: #00ff99;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: monospace;
+  width: 100%;
+  overflow-x: auto;
+  box-shadow: 0 0 8px rgba(0,255,140,0.25);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .lp-card,
+  .lp-heading {
+    width: 98%; /* full width on mobile */
+  }
+
+  .lp-heading {
+    font-size: 20px; /* smaller for mobile */
+  }
+
+  .lp-title {
+    font-size: 16px;
+    padding: 4px 8px;
+  }
+
+  .lp-text {
+    font-size: 12px;
+  }
+
+  .lp-code {
+    font-size: 10px;
+    padding: 8px;
+  }
+  .lp-container {
+  padding:3px;
+  }
+}

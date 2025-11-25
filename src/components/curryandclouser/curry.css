@@ -1,0 +1,121 @@
+/* Container */
+.curry-container {
+  max-width: 900px;
+  width: 95%; /* ensures good spacing on smaller screens */
+  margin: 20px auto;
+  padding: 25px;
+  background-color: #fefefe;
+  border-radius: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.curry-header {
+  text-align: center;
+  padding: 15px 0;
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+  color: white;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.curry-header h1 {
+  margin: 0;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+/* Sections */
+.curry-section {
+  background: #fff;
+  padding: 18px 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.curry-section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Titles */
+.curry-title {
+  color: #ff758c;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+/* Subtitles */
+.curry-subtitle {
+  color: #ff7eb3;
+  font-weight: 500;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* Text */
+.curry-text {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  word-wrap: break-word; /* prevents overflow on long text */
+}
+
+/* Lists */
+.curry-list {
+  margin: 10px 0 0 20px;
+  list-style-type: disc;
+  color: #555;
+}
+
+.curry-list li {
+  margin: 5px 0;
+}
+
+/* Code blocks */
+.curry-code {
+  background-color: #000;
+  color: #00ff99;
+  padding: 12px 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  margin-top: 10px;
+  box-shadow: 0 0 6px rgba(0,255,153,0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .curry-container {
+    padding: 1px;
+    width: 98%;
+    background:none;
+  }
+  .curry-header h1 {
+    font-size: 1.6em;
+  }
+  .curry-section {
+    padding: 12px 15px;
+  }
+  .curry-title {
+    font-size: 16px;
+  }
+  .curry-subtitle {
+    font-size: 14px;
+  }
+  .curry-text,
+  .curry-list li {
+    font-size: 13px;
+  }
+  .curry-code {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+}

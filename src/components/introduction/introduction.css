@@ -1,0 +1,116 @@
+/* Reset margins and padding for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden; /* prevent horizontal overflow */
+}
+
+/* Main Container */
+.intro-container {
+    width: 100%;
+    max-width: 950px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    margin: 0 auto;
+}
+
+/* Main heading with gradient */
+.intro-heading {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #ff6ec4, #7873f5);
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+}
+
+/* Card Box */
+.intro-card {
+    width: 100%;
+    background: linear-gradient(135deg, #f6a0c0, #e05f86);
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+    border-left: 6px solid #000;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* Hover effect */
+.intro-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* Title inside card */
+.intro-title {
+    font-size: 20px;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #ff6ec4, #ffb347);
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+/* General text */
+.intro-text,
+.intro-item {
+    font-size: 16px;
+    margin: 6px 0;
+    color: #fff;
+    line-height: 1.5;
+    word-wrap: break-word; /* prevents overflow of long text */
+}
+
+/* Stylish code */
+.intro-code {
+    background: #111;
+    color: #00e676;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 15px;
+    width: 100%;
+    overflow-x: auto;
+    box-shadow: 0 0 8px rgba(0,255,0,0.3);
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .intro-container {
+        padding: 12px;
+        gap: 12px;
+        background:none;
+    }
+    .intro-heading {
+        font-size: 20px;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .intro-card {
+        padding: 12px;
+        border-radius: 12px;
+    }
+    .intro-title {
+        font-size: 15px;
+        padding: 6px 10px;
+    }
+    .intro-text,
+    .intro-item {
+        font-size: 14px;
+    }
+    .intro-code {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+}

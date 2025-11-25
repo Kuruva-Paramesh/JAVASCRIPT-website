@@ -1,0 +1,93 @@
+.ls-container {
+    background-color: #f5f0f8; /* soft pinkish background */
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 900px;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ls-header {
+    text-align: center;
+    background: linear-gradient(90deg, #e05f86, #ff7eb9);
+    color: white;
+    padding: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.ls-section {
+    background: #fff;
+    margin: 0 auto;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 95%;
+}
+
+.ls-section:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.ls-title {
+    color: #e05f86;
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.ls-desc,
+.ls-list li {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+.ls-code {
+    background-color: #000;
+    padding: 10px;
+    border-radius: 8px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    overflow-x: auto;
+    color: #00ff99;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .ls-container {
+        padding: 12px;
+    }
+
+    .ls-header {
+        font-size: 1.5em;
+        padding: 12px 0;
+    }
+
+    .ls-section {
+        width: 98%;
+        padding: 12px;
+    }
+
+    .ls-title {
+        font-size: 16px;
+    }
+
+    .ls-desc,
+    .ls-list li {
+        font-size: 12px;
+    }
+
+    .ls-code {
+        font-size: 12px;
+        padding: 8px;
+    }
+}

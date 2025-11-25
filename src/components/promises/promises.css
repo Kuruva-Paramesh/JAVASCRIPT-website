@@ -1,0 +1,119 @@
+/* Main container */
+.async-container {
+  width: 100%;
+  padding: 15px;
+  background: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Page title with visible gradient background */
+.async-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 10px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #ff6ec4, #7873f5); /* gradient pink → purple */
+  color: white; /* text color on top of gradient */
+  box-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+/* Subtitle / paragraph text */
+.async-subtitle {
+  text-align: center;
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* Card style */
+.async-card {
+  width: 98%;
+  background: #fff;
+  padding: 16px;
+  margin: 12px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(224, 95, 134, 0.2);
+  border-left: 5px solid #e05f86;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.async-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(183, 17, 67, 0.25);
+}
+
+/* Section heading with visible gradient background */
+.async-heading {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #9b0a47, #ff6ec4); /* dark pink → light pink */
+  color: white; /* text color on top of gradient */
+  text-align: left;
+  box-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Normal text */
+.async-text {
+  font-size: 16px;
+  color: #931717;
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+/* Code block */
+.code-block {
+  background: #000;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  overflow-x: auto;
+  border-left: 3px solid #e05f86;
+  box-shadow: 0 2px 10px rgba(0,255,136,0.2);
+}
+
+/* Remove bullets globally */
+ul, li {
+  list-style: none !important;
+  padding: 0;
+  margin: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .async-title {
+    font-size: 15px; /* smaller heading for mobile */
+    padding: 6px 5px;
+  }
+
+  .async-subtitle,
+  .async-text {
+    font-size: 12px; /* paragraph text smaller */
+  }
+
+  .async-card {
+    width: 95%;
+    padding: 12px;
+    border-radius: 10px;
+  }
+
+  .async-heading {
+    font-size: 13px; /* section heading smaller */
+    margin-bottom: 4px;
+    padding: 4px 5px;
+  }
+
+  .code-block {
+    font-size: 10px;
+    padding: 5px;
+  }
+}

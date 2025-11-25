@@ -1,0 +1,117 @@
+/* Reset global margins and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main container */
+.func-container {
+  max-width: 900px;
+  width: 95%;
+  margin: 20px auto;
+  padding: 25px;
+  background-color: #f9f8f6;
+  border-radius: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius:10px;
+}
+
+/* Header with gradient */
+.func-header {
+  text-align: center;
+  padding: 15px;
+  background: linear-gradient(90deg, #a86de7, #2575fc, rgb(26,26,152));
+  color: white;
+  border-radius: 12px;
+  font-size: 2em;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+}
+
+/* Section cards */
+.func-section {
+  background: #fff;
+  padding: 18px 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+
+.func-section:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Titles */
+.func-title {
+  color: #ee338e;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* Text */
+.func-text {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+  word-wrap: break-word; /* prevent overflow */
+}
+
+/* Lists */
+.func-list {
+  margin: 10px 0 0 20px;
+  list-style-type: disc;
+  color: #555;
+}
+
+/* Code blocks */
+.func-code {
+  background-color: #000;
+  color: #00ff99;
+  padding: 12px 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  margin-top: 10px;
+  box-shadow: 0 0 6px rgba(0,255,153,0.2);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .func-container {
+    padding: 1px;
+    width: 100%;
+    background:none;
+  }
+  .func-header {
+    font-size: 1em;
+  }
+  .func-section {
+    padding: 10px;
+        margin:10px 0px;
+
+  }
+  .func-title {
+    font-size: 16px;
+        margin:10px 0px;
+
+  }
+  .func-text,
+  .func-list li {
+    font-size: 13px;
+    margin:10px 0px;
+  }
+  .func-code {
+    font-size: 12px;
+    padding: 10px;
+        margin:10px 0px;
+
+  }
+}

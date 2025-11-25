@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full wrapper */
+.js-wrapper {
+  width: 100%;
+  padding: 15px;
+  background: #f0f2f5; /* lighter background */
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  border-radius:10px;
+}
+
+/* Heading with gradient */
+.js-heading {
+  text-align: center;
+  background: linear-gradient(90deg, #ff6ec4, #7873f5); /* pink to purple gradient */
+  color: #fff;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: 0.4s ease;
+}
+
+.js-heading:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 18px rgba(255,110,196,0.6), 0 6px 18px rgba(120,115,245,0.6);
+}
+
+/* Card */
+.js-card {
+  background: white;
+  width: 100%;
+  max-width: 900px;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.js-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Titles with gradient */
+.js-title {
+  background: linear-gradient(90deg, #ff6ec4, #fcb045); /* pink-orange gradient */
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #000;
+  margin: 12px 0;
+  font-size: 18px;
+  font-weight: 600;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.js-title:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(255,110,196,0.4), 0 4px 15px rgba(252,176,69,0.4);
+}
+
+/* Notes / bullets */
+.js-note {
+  padding-left: 6px;
+  margin: 6px 0;
+  list-style: none;
+  font-size: 15px;
+  color: #555;
+}
+
+/* Code boxes with neon effect */
+.js-code {
+  background: #1a1a1a;
+  color: #00e676;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-family: monospace;
+  box-shadow: 0 0 8px rgba(0,255,118,0.4);
+  transition: 0.3s ease;
+}
+
+.js-code:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 12px rgba(0,255,118,0.6);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .js-wrapper {
+    padding: 1px;
+    background:none;
+    width:100%
+  }
+  .js-heading {
+    font-size: 22px;
+    padding: 10px;
+  }
+  .js-title {
+    font-size: 16px;
+    padding: 4px 8px;
+  }
+  .js-note {
+    font-size: 12px;
+  }
+  .js-code {
+    font-size: 12px;
+    padding: 8px;
+  }
+}

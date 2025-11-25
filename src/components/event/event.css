@@ -1,0 +1,97 @@
+/* Container */
+.ev-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 25px;
+  background-color: #1F4670;
+  border-radius: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.ev-header {
+  text-align: center;
+  padding: 15px 0;
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+  color: white;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.ev-header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+.ev-header h3 {
+  margin-top: 5px;
+  font-weight: 400;
+}
+
+/* Sections */
+.ev-section {
+  background: #fff;
+  padding: 18px 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ev-section:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+/* Titles */
+.ev-title {
+  color: #36d1dc;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Text */
+.ev-text {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* Lists */
+.ev-list {
+  margin: 10px 0 0 20px;
+  list-style-type: disc;
+  color: #555;
+}
+
+/* Code blocks */
+.ev-code {
+  background-color: #000;
+  padding: 12px 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ev-container {
+    width:100%;
+    padding: 1px;
+  }
+  .ev-header h1 {
+    font-size: 1.6em;
+  }
+  .ev-section {
+    padding: 4px;
+  }
+  .ev-code {
+    font-size: 12px;
+    margin-bottom:10px;
+  }
+}

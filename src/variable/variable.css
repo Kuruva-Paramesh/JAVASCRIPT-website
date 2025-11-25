@@ -1,0 +1,120 @@
+/* Main background */
+.var-container {
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    background: #f5f6fa;      /* light and clean */
+    min-height: 100vh;
+    border-radius: 10px;
+}
+
+/* Main card wrapper */
+.var-card {
+    width: 90%;
+    max-width: 900px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border-left: 6px solid #000;
+}
+
+/* Main heading */
+.heading {
+    text-align: center;
+    background: linear-gradient(90deg, #ff6ec4, #7873f5); /* pink to purple gradient */
+    color: #fff;
+    padding: 18px;
+    border-radius: 10px;
+    font-size: 32px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+    font-weight: bold;
+}
+
+
+/* Sub heading (Types of variables) */
+.sub-heading {
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+}
+
+/* Each section card */
+.card {
+    background: #e05f86;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid #e6e6e6;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s ease-in-out;
+    list-style: none;  
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+/* Title inside the card */
+.card-title {
+    background: #000;
+    color: #000; 
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Bad points */
+.bad {
+    color:#000;
+    font-weight: bold;
+}
+
+/* Text styling */
+p, li, ul {
+    font-size: 16px;
+    line-height: 1.6;
+    list-style: none;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .heading {
+        font-size: 13px;  
+        padding: 10px;
+    }
+    .var-container {
+        padding: 1px;
+        width:100%;
+        background:none;
+
+    }
+    .var-card {
+        width: 100%; /* full width on mobile */
+        padding: 15px;
+        background:none;
+        border:none;
+
+
+    }
+    .card {
+        padding: 10px;
+        width: 100%; /* full width */
+    }
+    .card-title {
+        font-size: 12px; 
+    }
+    p, li {
+        font-size: 10px; 
+    }
+    .sub-heading{
+        font-size:12px;
+    }
+}

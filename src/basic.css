@@ -1,0 +1,203 @@
+.basic {
+    display: flex;
+    width: 100%;
+    box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.2);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* LEFT SIDE NAVIGATION */
+.left {
+    width: 20%;
+    background: linear-gradient(180deg, #1B2735, #20395D);
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    padding-bottom: 20px;
+    border-right: 2px solid #1E90FF;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+.left h2 {
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 12px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    transition: 0.3s;
+}
+.left h2:hover {
+    color:#000;
+ background: linear-gradient(
+    135deg,
+    #d3637f 0%,
+    #b0526e 25%,
+    #9e2936 50%,
+    #c476a2 75%,
+    #8e4343 90%,
+    #279fdb 100%
+  );    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+.left h3 {
+    background: linear-gradient(90deg,#45A3F0,#2E62E5);
+    margin: 12px;
+    padding: 6px;
+    border-radius: 10px;
+    border: 2px solid rgba(58, 153, 237, 0.7);
+    color:white;
+    transition: 0.3s;
+}
+.left h3:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 8px #45A3F0;
+}
+
+.left h4 {
+    background: linear-gradient(90deg,#F4D19B,#FAD961);
+    margin: 12px;
+    padding: 8px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.left h4:hover {
+    transform: translateX(5px);
+    box-shadow: 0 0 8px #FAD961;
+}
+
+.left h5 {
+    padding: 10px;
+    margin: 12px;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0px 0px 3px rgba(255,255,255,0.2);
+    border-radius: 8px;
+    transition: 0.3s;
+    background: rgba(255,255,255,0.05);
+}
+.left h5:hover {
+    background: linear-gradient(90deg,#FF4E50,#F9D423);
+    color: #fff;
+    box-shadow: 0 0 8px #FF4E50;
+}
+
+/* Underline animation */
+.left h5::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 0;
+    bottom: 0;
+    height: 3px;
+    background: linear-gradient(45deg,#d81848,#23d67a,#7010b5,#0973a8);
+    transition: 0.25s;
+}
+.left h5:hover::after {
+    width: 100%;
+}
+
+/* RIGHT SIDE CONTENT */
+.right {
+    width: 80%;
+    text-align: left;
+    background: linear-gradient(180deg,#244e7c,#073559);
+    color: white;
+    font-size: 20px;
+    padding: 25px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.3);
+    border-left: 5px solid #1E90FF;
+}
+
+/* Right side headings */
+.right h4 {
+    background: linear-gradient(90deg,#F0DBE4,#F8C8DC);
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.right h4:hover {
+    color: #FF5C8D;
+    transform: translateX(8px);
+    box-shadow: 0 0 8px #FF5C8D;
+}
+
+.right h3 {
+    background: linear-gradient(90deg,#FAB686,#FFD07F);
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.right h3:hover {
+    color: #CF0969;
+    transform: translateX(8px);
+    box-shadow: 0 0 8px #CF0969;
+}
+
+/* JS Icon */
+.js1 {
+    width: 100px;
+    height: 50px;
+    margin-top: 30px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px #FFD700;
+    border: 5px solid transparent;
+    transition: 0.5s;
+}
+.js1:hover {
+    transform: scale(1.1) rotate(360deg);
+    border: 2px solid #FFD700;
+    box-shadow: 0 0 15px #FFD700;
+}
+.js2 {
+    width: 100%;
+    height: 100%;
+    box-shadow: 0px 0px 10px #FFD700;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 600px) {
+    .left {
+        width: 25%;
+        font-size: 10px;
+        border-right:none;
+        border-bottom: 2px solid #2E62E5;
+    }
+    .right {
+        width: 75%;
+        font-size: 12px;
+    }
+    .left h2, .left h3, .left h4, .left h5 {
+        font-size: 10px;
+        padding: 5px;
+    }
+    .js1 {
+        width: 70px;
+        height: 35px;
+        margin-top: 15px;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+    .left {
+        width: 25%;
+        font-size: 12px;
+    }
+    .right {
+        width: 75%;
+        font-size: 14px;
+    }
+    .left h2, .left h3, .left h4, .left h5 {
+        font-size: 14px;
+        padding: 6px;
+    }
+    .js1 {
+        width: 90px;
+        height: 45px;
+    }
+}

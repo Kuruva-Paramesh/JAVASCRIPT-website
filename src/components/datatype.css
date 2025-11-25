@@ -1,0 +1,128 @@
+.dt-container {
+    width: 100%;
+    padding: 20px;
+    background: #f5f7fc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    border-radius: 10px;
+}
+
+.dt-heading {
+    width: 96%;
+    background: #000;
+    color: #fff;
+    background: linear-gradient(90deg, #ff6ec4, #7873f5); /* pink to purple gradient */
+
+    padding: 14px;
+    text-align: center;
+    font-size: 26px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+}
+
+.dt-card {
+    width: 96%;
+    background: #e05f86;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.12);
+    border-left: 5px solid #000;
+    transition: 0.3s ease;
+}
+
+.dt-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 22px rgba(0,0,0,0.22);
+}
+
+.dt-title {
+    background: #000;
+    color: #ab3c57;
+    padding: 6px 10px;
+    display: inline-block;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.dt-title2 {
+    width: 96%;
+    background: #222;
+    color: #62c219;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 20px;
+    text-align: left;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+}
+
+.dt-subtitle {
+    width: 96%;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+.dt-text {
+    font-size: 15px;
+    color: #333;
+    margin: 5px 0;
+}
+
+.dt-tip {
+    font-size: 14px;
+    margin: 4px 0;
+    color: #222;
+}
+
+@media (max-width: 600px) {
+    .dt-container {
+        width: 100%;
+        padding: 1px;
+        gap: 10px;
+        background:none;
+    }
+
+    .dt-heading {
+        width: 100%;
+        font-size: 22px;   /* slightly smaller for mobile */
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+
+    .dt-card {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+
+    .dt-title {
+        font-size: 16px;
+        padding: 4px 8px;
+    }
+
+    .dt-title2 {
+        width: 100%;
+        font-size: 18px;
+        padding: 8px;
+        border-radius: 6px;
+    }
+
+    .dt-subtitle {
+        width: 100%;
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    .dt-text {
+        font-size: 12px;
+    }
+
+    .dt-tip {
+        font-size: 12px;
+    }
+}

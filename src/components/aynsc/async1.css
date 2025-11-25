@@ -1,0 +1,152 @@
+/* ===========================
+   Container
+=========================== */
+.async-container {
+  max-width: 900px;
+  width: 95%;
+  margin: 20px auto;
+  padding: 25px;
+  background-color: #fefefe;
+  border-radius: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* ===========================
+   Header
+=========================== */
+.async-header {
+  text-align: center;
+  padding: 15px 0;
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+  color: white;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.async-header h1 {
+  margin: 0;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+.async-header h3 {
+  margin-top: 8px;
+  font-weight: 400;
+  font-size: 1em;
+}
+
+/* ===========================
+   Sections
+=========================== */
+.async-section {
+  background: #fff;
+  padding: 18px 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.async-section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* ===========================
+   Titles
+=========================== */
+.async-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+}
+
+.async-subtitle {
+  color: #5b86e5;
+  font-weight: 500;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* ===========================
+   Text
+=========================== */
+.async-text {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  word-wrap: break-word;
+}
+
+/* ===========================
+   Lists
+=========================== */
+.async-list {
+  margin: 10px 0 0 20px;
+  color: #555;
+  list-style-type: disc;
+}
+
+.async-list li {
+  margin: 5px 0;
+}
+
+/* ===========================
+   Code Blocks
+=========================== */
+.async-code {
+  background-color: #000;
+  color: #00e5ff;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  overflow-x: auto;        /* FIXED */
+  white-space: pre-wrap;   /* FIXED */
+  word-break: break-all;   /* FIXED */
+  box-shadow: 0 0 6px rgba(0,229,255,0.2);
+  margin-top: 10px;
+}
+
+/* ===========================
+   Responsive (Mobile)
+=========================== */
+@media (max-width: 768px) {
+  .async-container {
+    padding: 10px;
+    width: 98%;
+    box-shadow: none;
+    background: none;
+  }
+
+  .async-header h1 {
+    font-size: 1.3em;
+  }
+
+  .async-section {
+    padding: 12px 10px;
+  }
+
+  .async-title {
+    font-size: 16px;
+  }
+
+  .async-subtitle {
+    font-size: 14px;
+  }
+
+  .async-text,
+  .async-list li {
+    font-size: 13px;
+  }
+
+  .async-code {
+    font-size: 12px;
+    padding: 10px;
+    overflow-x: auto;
+  }
+}

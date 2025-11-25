@@ -1,0 +1,115 @@
+/* Container */
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top:100px;
+    min-height: 100vh;
+    background:#073355;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    border-radius:5px;
+    box-shadow:0px 0px 3px #fff;
+    animation: im1 1s infinite linear;
+}
+
+/* Image styling */
+.js2 {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px #FFD700, 0 0 40px #FF4500;
+    transition: transform 0.8s ease, box-shadow 0.5s ease;
+    animation: im 4s infinite linear;
+}
+
+@keyframes im1 {
+  0% {
+    box-shadow: 0 0 2px #ff004f, 0 0 2px #ff004f;
+  }
+  25% {
+    box-shadow: 0 0 2px #ff7a00, 0 0 2px #ff7a00;
+  }
+  50% {
+    box-shadow: 0 0 2px #00eaff, 0 0 2px #00eaff;
+  }
+  75% {
+    box-shadow: 0 0 2px #9d00ff, 0 0 2px #9d00ff;
+  }
+  100% {
+    box-shadow: 0 0 2px #ff004f, 0 0 2px #ff004f;
+  }
+}
+
+
+@keyframes im {
+  0% {
+    box-shadow: 0 0 15px #ff004f, 0 0 30px #ff004f;
+  }
+  25% {
+    box-shadow: 0 0 15px #ff7a00, 0 0 30px #ff7a00;
+  }
+  50% {
+    box-shadow: 0 0 15px #00eaff, 0 0 30px #00eaff;
+  }
+  75% {
+    box-shadow: 0 0 15px #9d00ff, 0 0 30px #9d00ff;
+  }
+  100% {
+    box-shadow: 0 0 15px #ff004f, 0 0 30px #ff004f;
+  }
+}
+
+
+/* Main title */
+.main-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #FFD700;
+    text-shadow: 2px 2px 5px rgba(255,255,255,0.2);
+    transition: 0.5s;
+}
+
+.main-title:hover {
+    color: #FF4500;
+    text-shadow: 4px 4px 10px rgba(255, 69, 0, 0.6);
+    transform: scale(1.05);
+}
+
+/* Quote */
+.quote {
+    font-size: 1.8rem;
+    font-style: italic;
+    color: #00FFFF;
+    text-shadow: 2px 2px 8px #000;
+    transition: 0.5s;
+}
+
+.quote:hover {
+    color: #FF69B4;
+    transform: scale(1.05) rotate(-2deg);
+    text-shadow: 3px 3px 10px rgba(255,105,180,0.7);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .js2 {
+        width: 180px;
+        height: 180px;
+    }
+
+    .main-title {
+        font-size: 1.5rem;
+    }
+
+    .quote {
+        font-size: 1.2rem;
+    }
+}

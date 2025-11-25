@@ -1,0 +1,129 @@
+/* Main Container */
+.mod-container {
+    width: 100%;
+    min-height: 100vh;
+    background: #f3f4f7;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Card wrapper */
+.mod-card {
+    width:100%;
+    background: #E05F86;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.12);
+    border-left: 6px solid #000;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mod-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(183,17,67,0.25);
+}
+
+/* Main Heading with Gradient */
+.mod-heading {
+    background: linear-gradient(90deg, #ff6ec4, #7873f5); /* pink → purple gradient */
+    color: #fff;
+    padding: 14px;
+    font-size: 28px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+}
+
+/* Titles */
+.mod-title {
+    font-size: 20px;
+    background: #80473c;
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #ffb84d;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+/* Subtitle */
+.mod-subtitle {
+    font-size: 17px;
+    margin-top: 12px;
+    color: #222;
+    font-weight: 600;
+}
+
+/* Paragraph text */
+.mod-text {
+    font-size: 15px;
+    color: #333;
+    margin: 5px 0 12px 0;
+    line-height: 1.5;
+}
+
+/* Code Blocks */
+.mod-code {
+    background: #111;
+    color: #00e676;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: monospace;
+    width: 100%;
+    overflow-x: auto;
+    box-shadow: 0 0 6px rgba(0,255,0,0.3);
+}
+
+/* List styling */
+.mod-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.mod-list li {
+    font-size: 15px;
+    margin: 6px 0;
+    padding: 6px;
+    background: #E05F86;
+    border-radius: 6px;
+    border-left: 4px solid #000;
+}
+
+/* Divider */
+.mod-line {
+    border: none;
+    height: 2px;
+    background: #000;
+    margin: 20px 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .mod-card {
+        width: 100%;  /* increased width for mobile */
+        padding: 6px;
+    }
+    .mod-heading {
+        font-size: 20px; /* smaller heading for mobile */
+    }
+    .mod-title {
+        font-size: 16px;
+        padding: 6px 10px;
+    }
+    .mod-subtitle,
+    .mod-text,
+    .mod-list li {
+        font-size: 12px;
+    }
+    .mod-code {
+        font-size: 10px;
+        padding: 8px;
+    }
+    .mod-container{
+        padding:5px;
+    }
+}

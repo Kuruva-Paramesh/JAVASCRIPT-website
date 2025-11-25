@@ -1,0 +1,119 @@
+/* Container */
+.es6-container {
+  max-width: 900px;
+  width: 95%; /* responsive width */
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 15px;
+  background:#09375B;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.es6-header {
+  text-align: center;
+  padding: 15px 0;
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+  color: white;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.es6-header h1 {
+  margin: 0;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+.es6-header h3 {
+  margin-top: 5px;
+  font-weight: 400;
+}
+
+/* Sections */
+.es6-section {
+  background: #fff;
+  padding: 18px 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+
+.es6-section:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+/* Titles */
+.es6-title {
+  color: #ff5e62;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+/* Text */
+.es6-text {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  word-wrap: break-word; /* prevent overflow */
+}
+
+/* Lists */
+.es6-list {
+  margin: 10px 0 0 20px;
+  list-style-type: disc;
+  color: #555;
+}
+
+.es6-list li {
+  margin: 6px 0;
+}
+
+/* Code blocks */
+.es6-code {
+  background-color: #000;
+  color: #00ff99;
+  padding: 12px 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  margin-top: 10px;
+  box-shadow: 0 0 6px rgba(0,255,153,0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .es6-container {
+    padding: 1px;
+    width: 100%;
+    background:none;
+  }
+  .es6-header h1 {
+    font-size: 1.6em;
+  }
+  .es6-header h3 {
+    font-size: 1em;
+  }
+  .es6-section {
+    padding: 12px 15px;
+  }
+  .es6-title {
+    font-size: 16px;
+  }
+  .es6-text,
+  .es6-list li {
+    font-size: 13px;
+  }
+  .es6-code {
+    font-size: 12px;
+    padding: 5px;
+  }
+}

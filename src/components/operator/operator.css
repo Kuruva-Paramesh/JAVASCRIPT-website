@@ -1,0 +1,129 @@
+/* MAIN CONTAINER */
+.op-container {
+    width: 100%;
+    max-width: 820px;
+    margin: auto;
+    padding: 15px;
+    background: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* MAIN HEADER WITH GRADIENT */
+.op-header {
+    text-align: center;
+    background: linear-gradient(90deg, #ff6ec4, #7873f5); /* pink → purple gradient */
+    color: white;
+    padding: 14px 12px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 24px;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* SUBTITLE */
+.op-subtitle {
+    background: linear-gradient(90deg, #9b0a47, #ff6ec4); /* dark pink → light pink gradient */
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 5px #e05f8677;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* DESCRIPTION */
+.op-desc {
+    padding-left: 5px;
+    color: #444;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* CARD STYLE */
+.op-card {
+    background: #E05F86;
+    padding: 14px;
+    border-radius: 12px;
+    margin-top: 15px;
+    box-shadow: 0px 4px 12px rgba(224, 95, 134, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.op-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(183, 17, 67, 0.3);
+}
+
+/* TITLE INSIDE CARD */
+.op-title {
+    background: linear-gradient(90deg, #ff6ec4, #e05f86); /* gradient pink → red */
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* LIST WITHOUT BULLETS */
+.op-list {
+    list-style: none;
+    padding-left: 5px;
+}
+
+.op-list li {
+    padding: 6px 0;
+    font-size: 15px;
+    color:#000;
+    border-bottom: 1px solid #f5d9e3;
+}
+
+.op-list li:last-child {
+    border-bottom: none;
+}
+
+/* CODE BOX */
+.op-code {
+    background: #2d2d2d;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    overflow-x: auto;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    .op-container {
+        padding: 1px;
+        width:100%;
+        background:none;
+    }
+    .op-header {
+        font-size: 16px;
+        padding: 10px;
+    }
+    .op-subtitle {
+        font-size: 14px;
+        padding: 8px;
+    }
+    .op-card {
+        padding: 10px;
+    }
+    .op-title {
+        font-size: 14px;
+        padding: 6px;
+    }
+    .op-desc,
+    .op-list li {
+        font-size: 12px;
+    }
+    .op-code {
+        font-size: 10px;
+        padding: 8px;
+    }
+}
